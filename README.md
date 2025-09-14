@@ -28,22 +28,22 @@ A simple, secure blog application built with PHP. Users can register, log in, an
 - **Role-Based Access:** `requireRole()` restricts access based on user roles.
 
 ## File Structure
-assets/ # CSS files
-css/style.css # Custom styles
-includes/ # Core application files
-auth.php # Defines requireRole() for access control
-config.php # Database connection & e() escape helper
-footer.php # Common HTML footer
-header.php # Common HTML header & session handling
-public/ # Web root (accessible via browser)
-index.php # Home page displaying blog posts
-login.php # User login
-register.php # User registration
-create_post.php # Create new posts
-edit_post.php # Edit existing posts
-delete_post.php # Delete posts
-unauthorized.php # Access denied page
-db.sql # SQL script for database and tables
+assets/  ## CSS files<br>
+css/style.css # Custom styles<br> 
+includes/ # Core application files<br>
+auth.php # Defines requireRole() for access control<br>
+config.php # Database connection & e() escape helper<br>
+footer.php # Common HTML footer<br>
+header.php # Common HTML header & session handling<br>
+public/ # Web root (accessible via browser)<br>
+index.php # Home page displaying blog posts<br>
+login.php # User login<br>
+register.php # User registration<br>
+create_post.php # Create new posts<br>
+edit_post.php # Edit existing posts<br>
+delete_post.php # Delete posts<br>
+unauthorized.php # Access denied page<br>
+db.sql # SQL script for database and tables<br>
 
 ## Setup
 
@@ -80,6 +80,4 @@ A secure, role-based blog application with clean code, safe database operations,
 
 
 ---
-
-## File Structure
 
